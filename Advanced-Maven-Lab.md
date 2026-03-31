@@ -19,3 +19,12 @@ Part 2
 3.Project reports
 <img width="1568" height="558" alt="image" src="https://github.com/user-attachments/assets/8eb3cba4-32e9-4185-a9f3-8de3694462f2" />
 4.The site was successfully generated even with warnings and reports are easy to navigate via the browser.The target/site directory contains all generated HTML files.
+
+
+Part 3 
+1.The clean command was executed and completed successfully. It removed the target directory and all previously generated build artifacts, resulting in a build success.
+2.The compile phase was executed successfully. The source code was compiled and .class files were generated in the target/classes directory, resulting in a build success.
+3.The package phase resulted in a build failure.The failure occurred due to test failures in the unirest-modules-jackson module. A total of 148 tests were run, with 3 failures in the JSONObjectTest class, likely caused by formatting differences due to Java version incompatibility.
+<img width="1600" height="792" alt="image" src="https://github.com/user-attachments/assets/4a8baa76-141b-4dcd-8472-e89fbcc8f194" />
+4.The verify phase also resulted in a build failure.This is because it depends on the successful completion of the package phase, which had already failed due to test errors.
+5.The install phase resulted in a build failure.Since the earlier phases did not complete successfully.
